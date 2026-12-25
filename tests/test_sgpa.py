@@ -22,3 +22,7 @@ def test_invalid_credits():
 def test_empty_subjects():
     with pytest.raises(ValueError):
         calculate_sgpa([])
+def test_sgpa_boundary_values():
+    subjects = [(2, 0), (2, 10)]
+
+    assert calculate_sgpa(subjects) == 5.0
