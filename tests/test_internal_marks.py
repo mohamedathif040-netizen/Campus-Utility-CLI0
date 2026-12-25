@@ -22,3 +22,5 @@ def test_negative_marks():
 def test_zero_maximum():
     with pytest.raises(ValueError):
         validate_marks(10, 0)
+def test_zero_obtained_marks():
+    assert validate_marks(0, 20) is True

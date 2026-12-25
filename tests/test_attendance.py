@@ -30,3 +30,8 @@ def test_zero_conducted_classes():
 def test_negative_upcoming_classes():
     with pytest.raises(ValueError):
         predict_attendance(25, 40, -5)
+def test_exact_75_percent_attendance():
+    result = predict_attendance(30, 40, 0)
+
+    assert result["current"] == 75.0
+    assert result["eligible"] is True
