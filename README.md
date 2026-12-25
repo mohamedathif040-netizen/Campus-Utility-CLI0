@@ -148,7 +148,7 @@ python -m pytest -v
 
 \- Lakshith – Attendance and internal marks testing.
 
-\- Member 4 – CI/CD and security automation.
+\- Umar – CI/CD and security automation.
 
 
 
