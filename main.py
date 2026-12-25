@@ -5,6 +5,28 @@ from modules.attendance import predict_attendance
 from modules.internal_marks import validate_marks
 
 
+def show_about():
+
+    print("\n================================")
+    print("          ABOUT PROJECT")
+    print("================================")
+
+    print("Project: Campus Utility CLI")
+    print("Language: Python")
+    print("Platform: Command Line Interface")
+
+    print("\nProject Features:")
+    print("1. SGPA Calculator")
+    print("2. CGPA Calculator")
+    print("3. Attendance Predictor")
+    print("4. Internal Marks Validator")
+
+    print("\nPurpose:")
+    print("A utility application designed")
+    print("to help VTU engineering students.")
+
+    print("================================")
+
 def main():
 
     while True:
@@ -16,7 +38,8 @@ def main():
         print("2. CGPA Calculator")
         print("3. Attendance Predictor")
         print("4. Internal Marks Validator")
-        print("5. Exit")
+        print("5. About Project")
+        print("6. Exit")
         print("================================")
 
         choice = input("Enter your choice: ")
@@ -101,9 +124,13 @@ def main():
 
             elif choice == "5":
 
-                print("Thank you for using Campus Utility System!")
-                break
+               show_about()
 
+            elif choice == "6":
+
+              print("Thank you for using Campus Utility System!")
+              break
+             
             else:
 
                 print("Invalid choice. Please select 1 to 5.")
