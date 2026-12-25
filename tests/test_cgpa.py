@@ -22,3 +22,7 @@ def test_invalid_credits():
 def test_empty_semesters():
     with pytest.raises(ValueError):
         calculate_cgpa([])
+def test_cgpa_boundary_values():
+    semesters = [(20, 0), (20, 10)]
+
+    assert calculate_cgpa(semesters) == 5.0
