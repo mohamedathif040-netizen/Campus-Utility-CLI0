@@ -10,8 +10,9 @@ def show_about():
     print("\n================================")
     print("          ABOUT PROJECT")
     print("================================")
-
+    
     print("Project: Campus Utility CLI")
+    print("Version: 1.0")
     print("Language: Python")
     print("Platform: Command Line Interface")
 
